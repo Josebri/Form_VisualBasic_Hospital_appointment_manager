@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ideapad Flex 5\\Desktop\\Hospital\\SistemaHospital\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EBDCF35-D2D4-C7EA-4D8A-036D0A200A0B}|SistemaHospital\\SistemaHospital.vbproj|c:\\users\\ideapad flex 5\\desktop\\hospital\\sistemahospital\\sistemahospital\\registropacientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2EBDCF35-D2D4-C7EA-4D8A-036D0A200A0B}|SistemaHospital\\SistemaHospital.vbproj|solutionrelative:sistemahospital\\registropacientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EBDCF35-D2D4-C7EA-4D8A-036D0A200A0B}|SistemaHospital\\SistemaHospital.vbproj|c:\\users\\ideapad flex 5\\desktop\\hospital\\sistemahospital\\sistemahospital\\registropacientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2EBDCF35-D2D4-C7EA-4D8A-036D0A200A0B}|SistemaHospital\\SistemaHospital.vbproj|solutionrelative:sistemahospital\\registropacientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegistroPacientes.vb",
+              "DocumentMoniker": "C:\\Users\\ideapad Flex 5\\Desktop\\Hospital\\SistemaHospital\\SistemaHospital\\RegistroPacientes.vb",
+              "RelativeDocumentMoniker": "SistemaHospital\\RegistroPacientes.vb",
+              "ToolTip": "C:\\Users\\ideapad Flex 5\\Desktop\\Hospital\\SistemaHospital\\SistemaHospital\\RegistroPacientes.vb",
+              "RelativeToolTip": "SistemaHospital\\RegistroPacientes.vb",
+              "ViewState": "AgIAAIQAAAAAAAAAAAApwJUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-20T15:16:00.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegistroPacientes.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ideapad Flex 5\\Desktop\\Hospital\\SistemaHospital\\SistemaHospital\\RegistroPacientes.vb",
+              "RelativeDocumentMoniker": "SistemaHospital\\RegistroPacientes.vb",
+              "ToolTip": "C:\\Users\\ideapad Flex 5\\Desktop\\Hospital\\SistemaHospital\\SistemaHospital\\RegistroPacientes.vb [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaHospital\\RegistroPacientes.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-20T15:14:01.867Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
